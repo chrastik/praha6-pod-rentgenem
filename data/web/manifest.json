@@ -1,7 +1,7 @@
 {
-  "aktualizovano": "2026-12-02T00:02:06.052Z",
+  "aktualizovano": "2026-12-03T05:01:49.072Z",
   "usneseni": {
-    "pocet": 27984,
+    "pocet": 28260,
     "roky": [
       2026,
       2025,
@@ -30,12 +30,12 @@
       2002
     ],
     "organy": {
-      "RMC": 23833,
-      "ZMC": 4151
+      "RMC": 24083,
+      "ZMC": 4177
     },
     "rozsah": {
       "od": "2002-12-06",
-      "do": "2026-08-31"
+      "do": "2026-11-30"
     }
   },
   "datasety": {
@@ -44,8 +44,8 @@
       "aktualizovano": "2026-11-30T16:05:41.113Z"
     },
     "smlouvy": {
-      "pocet": 13600,
-      "aktualizovano": "2026-09-05T18:17:50.293Z"
+      "pocet": 13610,
+      "aktualizovano": "2026-12-03T05:01:45.456Z"
     },
     "faktury": {
       "pocet": 18538,
@@ -56,8 +56,8 @@
       "aktualizovano": "2026-11-30T16:05:49.829Z"
     },
     "deska": {
-      "pocet": 131,
-      "aktualizovano": "2026-09-04T19:36:59.544Z"
+      "pocet": 268,
+      "aktualizovano": "2026-12-03T05:00:47.554Z"
     },
     "scitani": {
       "pocet": 1,
@@ -69,11 +69,11 @@
     },
     "dotace": {
       "pocet": 1353,
-      "aktualizovano": "2026-12-02T00:02:05.988Z"
+      "aktualizovano": "2026-12-03T05:01:48.957Z"
     },
     "zakazky-prehled": {
       "pocet": 482,
-      "aktualizovano": "2026-12-02T00:02:06.047Z"
+      "aktualizovano": "2026-12-03T05:01:49.066Z"
     },
     "interpelace": {
       "pocet": 824,
