@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-04T05:17:36.449Z",
+  "aktualizovano": "2026-12-04T05:57:34.597Z",
   "usneseni": {
     "pocet": 28260,
     "roky": [
@@ -45,7 +45,7 @@
     },
     "smlouvy": {
       "pocet": 13619,
-      "aktualizovano": "2026-12-04T05:17:32.645Z"
+      "aktualizovano": "2026-12-04T05:57:30.779Z"
     },
     "faktury": {
       "pocet": 18538,
@@ -57,7 +57,7 @@
     },
     "deska": {
       "pocet": 274,
-      "aktualizovano": "2026-12-04T05:17:16.999Z"
+      "aktualizovano": "2026-12-04T05:57:19.385Z"
     },
     "scitani": {
       "pocet": 1,
@@ -69,11 +69,11 @@
     },
     "dotace": {
       "pocet": 1353,
-      "aktualizovano": "2026-12-04T05:17:36.347Z"
+      "aktualizovano": "2026-12-04T05:57:34.479Z"
     },
     "zakazky-prehled": {
       "pocet": 485,
-      "aktualizovano": "2026-12-04T05:17:36.443Z"
+      "aktualizovano": "2026-12-04T05:57:34.590Z"
     },
     "interpelace": {
       "pocet": 824,
