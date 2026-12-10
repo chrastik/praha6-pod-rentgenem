@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-09T19:21:29.493Z",
+  "aktualizovano": "2026-12-10T22:27:40.437Z",
   "usneseni": {
     "pocet": 28260,
     "roky": [
@@ -69,15 +69,15 @@
     },
     "dotace": {
       "pocet": 1353,
-      "aktualizovano": "2026-12-09T19:21:29.060Z"
+      "aktualizovano": "2026-12-10T22:27:40.342Z"
     },
     "zakazky-prehled": {
       "pocet": 487,
-      "aktualizovano": "2026-12-09T19:21:29.488Z"
+      "aktualizovano": "2026-12-10T22:27:40.431Z"
     },
     "interpelace": {
       "pocet": 824,
-      "aktualizovano": "2026-12-04T06:42:06.003Z"
+      "aktualizovano": "2026-12-10T22:27:38.535Z"
     }
   }
 }
